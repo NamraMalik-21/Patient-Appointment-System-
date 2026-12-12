@@ -13,7 +13,7 @@ Build: `npm run build` (output in `dist/`).
 Netlify/Vercel: build command `npm run build`, publish dir `dist`. (HashRouter + relative base, so GitHub Pages also works.)
 
 - Git repository: <https://github.com/NamraMalik-21/Patient-Appointment-System-.git>
-- Live link: <add link>
+- Live link: <https://patient-appointment-system-p6fs.netlify.app>
 - Login: not required (no accounts; dummy data only)
 
 ## Features / requirements map
