@@ -1,0 +1,8 @@
+[
+{"id":1,"name":"Dr. Ayesha Khan","specialty":"Cardiology","experience":12,"fee":3000,"bio":"Heart specialist focusing on prevention and blood pressure care.","slots":["09:00","10:00","11:00","14:00"]},
+{"id":2,"name":"Dr. Bilal Ahmed","specialty":"Dermatology","experience":8,"fee":2500,"bio":"Treats skin, hair and allergy conditions for all ages.","slots":["10:00","11:00","15:00","16:00"]},
+{"id":3,"name":"Dr. Sana Malik","specialty":"Pediatrics","experience":10,"fee":2000,"bio":"Child health, vaccinations and growth monitoring.","slots":["09:00","09:30","10:00","10:30"]},
+{"id":4,"name":"Dr. Usman Tariq","specialty":"Orthopedics","experience":15,"fee":3500,"bio":"Joint, bone and sports injury treatment.","slots":["12:00","13:00","14:00","17:00"]},
+{"id":5,"name":"Dr. Hina Raza","specialty":"General Physician","experience":6,"fee":1500,"bio":"First point of contact for common illnesses and checkups.","slots":["09:00","11:00","13:00","15:00"]},
+{"id":6,"name":"Dr. Farhan Ali","specialty":"Dentistry","experience":9,"fee":2200,"bio":"Dental checkups, fillings and cosmetic dentistry.","slots":["10:00","12:00","14:00","16:00"]}
+]
